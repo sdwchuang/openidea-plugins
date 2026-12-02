@@ -1,0 +1,6 @@
+repository = "https://github.com/boomcactus/OpenIdea-TranslationPlugin"
+
+[[versions]]
+version = "0.1.8"
+package = "https://github.com/boomcactus/OpenIdea-TranslationPlugin/releases/download/v0.1.8/boomcactus.translation-0.1.8.oiplugin"
+sha256 = "ab55ade00a96e9a98ab345be88d41fa25c759b459d8b50a75f2f833aa466d94d"

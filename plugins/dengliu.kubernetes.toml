@@ -1,0 +1,36 @@
+repository = "https://github.com/dengliu/openidea-kubernetes"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/dengliu/openidea-kubernetes/releases/download/v0.1.0/dengliu.kubernetes-0.1.0.oiplugin"
+sha256 = "08de08b76c6d38cf9769fc0a8dd336658ed6ccc3850b4161122e171ffc563d52"
+
+[[versions]]
+version = "0.3.1"
+package = "https://github.com/dengliu/openidea-kubernetes/releases/download/v0.3.1/dengliu.kubernetes-0.3.1.oiplugin"
+sha256 = "60ef665f2bae2d12b15bdbc15eafa13e2b401bfbd8c2a896de157c309499cd6e"
+
+[[versions]]
+version = "0.3.4"
+package = "https://github.com/dengliu/openidea-kubernetes/releases/download/v0.3.4/dengliu.kubernetes-0.3.4.oiplugin"
+sha256 = "e8eeeb9916e9c6a256aa46ee7053212cbeb44092505c24ccdc7f5767052068f7"
+
+[[versions]]
+version = "0.3.6"
+package = "https://github.com/dengliu/openidea-kubernetes/releases/download/v0.3.6/dengliu.kubernetes-0.3.6.oiplugin"
+sha256 = "4b8730e2fee2b612aa920fff9b01fbc1dad979fa794f760e2325b175e2fe805e"
+
+[[versions]]
+version = "0.3.12"
+package = "https://github.com/dengliu/openidea-kubernetes/releases/download/v0.3.12/dengliu.kubernetes-0.3.12.oiplugin"
+sha256 = "a5f99b1fc5bca22fd83b9540de66f346bd5e3bceb2f52b280428a241206f851a"
+
+[[versions]]
+version = "0.3.14"
+package = "https://github.com/dengliu/openidea-kubernetes/releases/download/v0.3.14/dengliu.kubernetes-0.3.14.oiplugin"
+sha256 = "7a1b0098fbb904d17ad2b66265b2ab223eb9e9a479e88bd4fea84dd480f7deb3"
+
+[[versions]]
+version = "0.3.15"
+package = "https://github.com/dengliu/openidea-kubernetes/releases/download/v0.3.15/dengliu.kubernetes-0.3.15.oiplugin"
+sha256 = "a53e92fd018fd8d2b0b4cbc612a4ba65cff8fd45e053ab3608e9550adead74c8"

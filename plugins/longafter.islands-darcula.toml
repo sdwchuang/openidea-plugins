@@ -1,0 +1,11 @@
+repository = "https://github.com/longafterx/openidea-islands-darcula"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/longafterx/openidea-islands-darcula/releases/download/v0.1.0/longafter.islands-darcula-0.1.0.oiplugin"
+sha256 = "2dc9bdc95c48079967a2c50c90615118d4f3c4839977f2e63fca74d69466de97"
+
+[[versions]]
+version = "0.3.0"
+package = "https://github.com/longafterx/openidea-islands-darcula/releases/download/v0.3.0/longafter.islands-darcula-0.3.0.oiplugin"
+sha256 = "8753011ea51a28120796f6a8f3c7fd6a9aa86629723a79f2950862d275f1cb38"

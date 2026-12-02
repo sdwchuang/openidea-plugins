@@ -1,0 +1,25 @@
+repository = "https://github.com/allon2/mybatis-helper"
+suggest = ["pom.xml"]
+
+# Re-run after replacing the v0.6.0 release asset (previous run downloaded the old package).
+[[versions]]
+version = "0.6.0"
+package = "https://github.com/allon2/mybatis-helper/releases/download/v0.6.0/allon2.mybatis-helper-0.6.0.oiplugin"
+sha256 = "c53dd32e4dce042985955f88990f686741fb7fe6c6cd4b8af55122bbf370e7c9"
+
+# 0.6.0.1 was replaced by 0.6.1: the registry and the manifest require a
+# three-part semver, so the four-part 0.6.0.1 failed CI and could not install.
+[[versions]]
+version = "0.6.1"
+package = "https://github.com/allon2/mybatis-helper/releases/download/v0.6.1/allon2.mybatis-helper-0.6.1.oiplugin"
+sha256 = "572da771026ff7296fe09791ffb6c4385cf0c7632aeac2b7bfbb03f2814c356f"
+
+# 0.7.0 adds the Search Everywhere provider: type `namespace.id` into the
+# search box to jump to the statement's position in the mapper XML. The v0.7.0
+# release asset was replaced after the registry review: a bare-id query now
+# walks the project's real mapper XMLs instead of the navigation index, so it
+# answers on first use and covers mappers never visited.
+[[versions]]
+version = "0.7.0"
+package = "https://github.com/allon2/mybatis-helper/releases/download/v0.7.0/allon2.mybatis-helper-0.7.0.oiplugin"
+sha256 = "849171eb4d9c3263fb1f2eff5222c36d181c41180512264456f1b7c09cbbb26f"

@@ -1,0 +1,6 @@
+repository = "https://github.com/thridhero/openidea-new-ui-buddy"
+
+[[versions]]
+version = "0.2.2"
+package = "https://github.com/thridhero/openidea-new-ui-buddy/releases/download/v0.2.2/thridhero.new-ui-buddy-0.2.2.oiplugin"
+sha256 = "341e5dfcc3c2aa75e9a47fa860e6ba3283b8135cfeb54b12233865d360ee1a9a"

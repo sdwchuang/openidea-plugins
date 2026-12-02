@@ -1,0 +1,6 @@
+repository = "https://github.com/dynamiatools/openidea-plugin"
+
+[[versions]]
+version = "0.10.3"
+package = "https://github.com/dynamiatools/openidea-plugin/releases/download/v0.10.3/dynamia.platform-0.10.3.oiplugin"
+sha256 = "c488276430e5c2106caacaf93ed128c2ba6847f3bfbe2ee23966fb336105df88"

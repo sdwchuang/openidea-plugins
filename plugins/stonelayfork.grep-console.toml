@@ -1,0 +1,6 @@
+repository = "https://github.com/stonelayfork/grep-console"
+
+[[versions]]
+version = "0.1.0"
+package = "https://github.com/stonelayfork/grep-console/releases/download/v0.1.0/stonelayfork.grep-console.0.1.0.oiplugin"
+sha256 = "6ceefb1704d31ca1797bcc0cee250384254b3742fc12051fd1dfce4b877dc320"
